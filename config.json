@@ -1,0 +1,9 @@
+{
+    "headless": false,
+    "stealth_mode": true,
+    "default_wait_time": 15,
+    "screenshots": true,
+    "logs": true,
+    "implicit_wait": 10,
+    "page_load_timeout": 30
+}
